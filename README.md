@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/microsoft/vscode-docs/main/docs/getstarted/images/code-stable.png" alt="VSCode Guide Banner" />
+ <img src="https://raw.githubusercontent.com/iuoz/vscode-complete-guide/main/assets/img/vscode_banner.png" alt="banner" />
 
 <br><br>
 
@@ -11,7 +11,7 @@
 
 ---
 
-# 🚀 Ultimate VSCode Setup & Guide
+# Ultimate VSCode Setup & Guide
 
 A complete, practical, and beginner-friendly guide to configuring VSCode for **productivity**, **performance**, and a **clean development workflow**.
 
@@ -19,25 +19,32 @@ This repository provides both **ready-to-use configs** and **clear explanations*
 
 ---
 
-## ⚡ Quick Start
+## Quick Start
 
-> [!TIP]
-> **Get your perfect setup in under 2 minutes**
+**Get your perfect setup in under 2 minutes**
 
-1. Copy the provided `settings.json`
+1. Copy the provided [`settings.json`](settings.json) to your VSCode user settings
 2. Install recommended extensions
 3. Restart VSCode
 
 Done — your environment is ready.
 
+### How to Apply Settings
+
+1. Open the [`settings.json`](settings.json) file in this repository
+2. Copy all content
+3. In VSCode, press `Ctrl + Shift + P` (or `Cmd + Shift + P` on Mac)
+4. Type `Preferences: Open User Settings (JSON)`
+5. Paste the content (or merge with your existing settings)
+6. Save and enjoy your optimized VSCode!
+
 ---
 
-## 📖 Documentation
+## Documentation
 
-> [!NOTE]
-> **Choose your preferred language**
+**Choose your preferred language**
 
-### 🇺🇸 English
+### English
 
 * **[Introduction](docs/en/introduction.md)** — What VSCode is and why customization matters
 * **[Appearance](docs/en/appearance.md)** — Fonts, themes, and UI customization
@@ -46,7 +53,7 @@ Done — your environment is ready.
 
 ---
 
-### 🇧🇷 Português
+### Português
 
 * **[Introdução](docs/pt-br/introducao.md)** — O que é o VSCode e por que personalizar
 * **[Aparência](docs/pt-br/aparencia.md)** — Fontes, temas e interface
@@ -55,10 +62,9 @@ Done — your environment is ready.
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-> [!IMPORTANT]
-> **Built for real developers** — not just a random config dump.
+**Built for real developers** — not just a random config dump.
 
 * Clean minimal interface setup
 * Performance-optimized settings
@@ -69,10 +75,9 @@ Done — your environment is ready.
 
 ---
 
-## 🎯 Project Goals
+## Project Goals
 
-> [!NOTE]
-> This guide helps developers:
+This guide helps developers:
 
 * Configure VSCode correctly from day one
 * Understand what each setting actually does
@@ -82,7 +87,7 @@ Done — your environment is ready.
 
 ---
 
-## 👥 Who This Is For
+## Who This Is For
 
 * Beginners learning VSCode
 * Developers wanting a clean setup
@@ -91,10 +96,35 @@ Done — your environment is ready.
 
 ---
 
-## 🤝 Contributing
+## Recommended Extensions
 
-> [!TIP]
-> Contributions are welcome and appreciated.
+To get the most out of this configuration, install these extensions:
+
+### Themes & Appearance
+* **Catppuccin** — Elegant dark theme with soft contrast
+* **Tokyo Night** — Modern vibrant theme
+* **Material Icon Theme** — Beautiful file icons
+
+### AI & Productivity
+* **GitHub Copilot** — AI-powered code completion
+* **GitHub Copilot Chat** — Chat with AI about your code
+
+### Code Quality
+* **Prettier** — Code formatter
+* **ESLint** — JavaScript/TypeScript linter
+
+### Utilities
+* **Auto Rename Tag** — Automatically rename paired HTML/XML tags
+* **Path Intellisense** — Autocomplete filenames
+* **GitLens** — Supercharge Git capabilities
+
+Open this project in VSCode and you'll be prompted to install recommended extensions automatically.
+
+---
+
+## Contributing
+
+Contributions are welcome and appreciated.
 
 You can help by:
 
@@ -105,16 +135,15 @@ You can help by:
 
 ---
 
-## ⭐ Support the Project
+## Support the Project
 
-> [!IMPORTANT]
-> If this guide helped you, consider giving the repository a star — it helps more developers discover it.
+If this guide helped you, consider giving the repository a star — it helps more developers discover it.
 
 ---
 
 <div align="center">
 
-**Created with ❤️ by hax**
+**Created with <3 by hax**
 
 *Helping developers build better coding environments.*
 

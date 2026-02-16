@@ -1,0 +1,22 @@
+{
+ "recommendations": [
+  // Themes
+  "catppuccin.catppuccin-vsc",
+  "enkia.tokyo-night",
+  // Icons
+  "PKief.material-icon-theme",
+  // GitHub Copilot
+  "github.copilot",
+  "github.copilot-chat",
+  // Custom CSS & JS
+  "be5invis.vscode-custom-css",
+  // Git
+  "eamodio.gitlens",
+  // Productivity
+  "esbenp.prettier-vscode",
+  "dbaeumer.vscode-eslint",
+  // General
+  "formulahendry.auto-rename-tag",
+  "christian-kohler.path-intellisense"
+ ]
+}
