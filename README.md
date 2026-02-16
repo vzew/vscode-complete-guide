@@ -1,12 +1,6 @@
 <div align="center">
  <img src="https://raw.githubusercontent.com/iuoz/vscode-complete-guide/main/assets/img/vscode_banner.png" alt="banner" />
 
-<br><br>
-
-  <img src="https://img.shields.io/badge/Editor-VSCode-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Docs-Bilingual-blueviolet?style=for-the-badge&logo=readthedocs" />
-  <img src="https://img.shields.io/badge/Focus-Productivity-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Performance-Optimized-orange?style=for-the-badge" />
 </div>
 
 ---
@@ -148,3 +142,4 @@ If this guide helped you, consider giving the repository a star — it helps mor
 *Helping developers build better coding environments.*
 
 </div>
+
