@@ -1,5 +1,5 @@
 <div align="center">
- <img src="https://raw.githubusercontent.com/iuoz/vscode-complete-guide/main/assets/img/vscode_banner.png" alt="banner" />
+ <img src="https://raw.githubusercontent.com/vzew/vscode-complete-guide/main/assets/img/vscode_banner.png" alt="banner" />
 
 </div>
 
